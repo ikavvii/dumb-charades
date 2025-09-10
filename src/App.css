@@ -1,0 +1,33 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  padding: 2em;
+}
+
+.instructions {
+  color: #888;
+}
+
+#reset-button {
+  color: #888;
+  position: absolute;
+  bottom: 1em;
+  right: 1em;
+  transform: scale(0.7);
+}
+
+#reset-button:hover {
+  border-color: rgb(203, 79, 79);
+}
+
+small {
+  color: #888;
+  position: absolute;
+  bottom: 1em;
+  left: 1em;
+}
